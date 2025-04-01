@@ -61,12 +61,31 @@ Step 6 - Running Tasks in the Terminal:
 
 ## Part 3 - Dependency Management:  
 
- 
+Step 4 - Viewing Project Dependencies:  
+<img width="1123" alt="Screenshot 2025-04-01 at 4 00 54 PM" src="https://github.com/user-attachments/assets/f595f61f-eec2-44b5-80fb-30c758ec3296" />  
+
+Step 5 - Viewing Dependencies in a Build Scan  
+<img width="1231" alt="Screenshot 2025-04-01 at 4 04 02 PM" src="https://github.com/user-attachments/assets/3bd8138c-12fd-4256-9d55-18ef76161ba4" />  
+
+<img width="1321" alt="Screenshot 2025-04-01 at 4 05 41 PM" src="https://github.com/user-attachments/assets/edf99ea6-6546-4cad-b058-e909cbe59ef6" />  
 
 
+<img width="1321" alt="Screenshot 2025-04-01 at 4 07 03 PM" src="https://github.com/user-attachments/assets/cabc2695-f402-4dba-9182-91f69ecf350a" />
 
-##Link to the repo used for the tutorial:
+I tried to clear the cache of my dependencies but each scan continued to say "The build did not resolve any dependencies":
+<img width="1321" alt="Screenshot 2025-04-01 at 4 17 32 PM" src="https://github.com/user-attachments/assets/55039997-77de-4c84-a330-b6e27537d8e1" />
 
-## Experience with the tutorial:
+I tried to delete a cache file after google and a fellow student's recommendation and it ended up messing up something with gradle:
+I tried to uninstall and reinstall, create a new repository, etc., but I continue to receive a build failure.
+I spoke with Professor Obermyer about this and will look into the problem.  
 
-# Compare Maven vs Gradle:
+<img width="1214" alt="Screenshot 2025-04-01 at 4 56 46 PM" src="https://github.com/user-attachments/assets/59272173-8d52-45a2-8392-6fefb21bff42" />  
+
+## Experience with the tutorial:  
+Until I encountered the build does not resolve any dependencies problem, the tutorial was very clear and went smoothly. I learned a lot about what files gradle generates and what information these files' contain. I learned more about the project structure and the gradle wrapper as well. 
+
+# Compare Maven vs Gradle:  
+
+Maven: 
+
+Gradle: 
