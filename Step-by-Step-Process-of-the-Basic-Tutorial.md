@@ -20,7 +20,7 @@
 
 <img width="903" alt="Screenshot 2025-03-29 at 5 09 22 PM" src="https://github.com/user-attachments/assets/e5d14d8c-ad19-4e81-bc6e-10b56794b3a7" />  
 
-**Step 3 - Invoking the Gradle Wrapper: ** 
+**Step 3 - Invoking the Gradle Wrapper:** 
 **app folder before using the wrapper:**
 <img width="1290" alt="Screenshot 2025-04-01 at 1 31 11 PM" src="https://github.com/user-attachments/assets/23109bab-85d8-4938-ac02-c3d762a65dfc" />
 Using the wrapper:  
@@ -35,7 +35,7 @@ Using the wrapper:
 **Step 6 - Understanding the Settings file:**
 <img width="1537" alt="Screenshot 2025-04-01 at 1 39 00 PM" src="https://github.com/user-attachments/assets/0542e988-def1-433e-bfa6-e457f44a4878" />
 
-**Step 7 - Understanding the Build Script: ** 
+**Step 7 - Understanding the Build Script:** 
 <img width="1512" alt="Screenshot 2025-04-01 at 2 02 18 PM" src="https://github.com/user-attachments/assets/761c94c3-d485-4654-80bd-3150fea8f77c" />
  
 ## Part 2 - Running the Tasks:  
@@ -47,7 +47,7 @@ Using the wrapper:
 
 <img width="934" alt="Screenshot 2025-04-01 at 2 07 03 PM" src="https://github.com/user-attachments/assets/074eb978-1344-4081-83ba-cebcbd91b366" />  
 
-**Step 4 - Viewing Tasks in the IDE: ** 
+**Step 4 - Viewing Tasks in the IDE:** 
 
 <img width="1512" alt="Screenshot 2025-04-01 at 2 17 36 PM" src="https://github.com/user-attachments/assets/1bf0e4a0-8c2e-446a-99da-f940378334bc" />
 
@@ -55,13 +55,13 @@ Using the wrapper:
   
 <img width="1512" alt="Screenshot 2025-04-01 at 2 18 26 PM" src="https://github.com/user-attachments/assets/f082b952-fa6c-490f-aa99-9ae00bc986c7" />  
 
-**Step 6 - Running Tasks in the Terminal:  **
+**Step 6 - Running Tasks in the Terminal:**
 
 <img width="1123" alt="Screenshot 2025-04-01 at 2 20 16 PM" src="https://github.com/user-attachments/assets/8f770c2d-277e-4dde-96e6-4d74c0c6e437" />  
 
 ## Part 3 - Dependency Management:  
 
-**Step 4 - Viewing Project Dependencies:  **
+**Step 4 - Viewing Project Dependencies:**
 <img width="1123" alt="Screenshot 2025-04-01 at 4 00 54 PM" src="https://github.com/user-attachments/assets/f595f61f-eec2-44b5-80fb-30c758ec3296" />  
 
 **Step 5 - Viewing Dependencies in a Build Scan**
@@ -86,6 +86,6 @@ Until I encountered the build does not resolve any dependencies problem, the tut
 
 # Compare Maven vs Gradle:  
 
-Maven: 
+**Maven:**
 
-Gradle: 
+**Gradle:**
