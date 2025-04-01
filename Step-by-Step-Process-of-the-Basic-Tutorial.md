@@ -84,6 +84,7 @@ I spoke with Professor Obermyer about this and will look into the problem.
 ## Experience with the tutorial:  
 Until I encountered the build does not resolve any dependencies problem, the tutorial was very clear and went smoothly. I learned a lot about what files gradle generates and what information these files' contain. I learned more about the project structure and the gradle wrapper as well. 
 
+
 # Compare Maven vs Gradle:  
 
 **Maven:**
